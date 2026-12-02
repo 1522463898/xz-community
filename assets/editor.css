@@ -1,0 +1,22 @@
+/* ============ 古腾堡式所见即所得编辑器 ============ */
+.xz-editor { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.editor-toolbar { display: flex; flex-wrap: wrap; gap: 2px; padding: 8px; border-bottom: 1px solid var(--line); background: #fafafa; position: sticky; top: 64px; z-index: 5; }
+.editor-toolbar button {
+  min-width: 32px; height: 32px; padding: 0 7px; border: 0; border-radius: 7px;
+  background: none; color: var(--muted); cursor: pointer; font-size: 13px; font-family: inherit;
+  transition: all .15s;
+}
+.editor-toolbar button:hover { background: var(--bg-soft); color: var(--accent); }
+.editor-toolbar button[data-block] { font-size: 12px; font-weight: 700; }
+.et-sep { width: 1px; height: 20px; background: var(--line); margin: 6px 5px; }
+.editor-area { min-height: 320px; padding: 16px 18px; outline: none; font-size: 16px; line-height: 1.8; color: var(--text); }
+.editor-area:empty::before { content: attr(data-placeholder); color: var(--muted-2); pointer-events: none; }
+.editor-area h2 { font-size: 22px; margin: 14px 0 8px; }
+.editor-area h3 { font-size: 18px; margin: 12px 0 6px; }
+.editor-area p { margin: 0 0 12px; }
+.editor-area ul, .editor-area ol { padding-left: 24px; margin: 0 0 12px; }
+.editor-area blockquote { border-left: 3px solid var(--accent); padding: 2px 14px; margin: 0 0 12px; color: var(--muted); background: rgba(79, 110, 247, .05); border-radius: 0 8px 8px 0; }
+.editor-area pre { background: #1e2230; color: #e5e9f5; padding: 12px 14px; border-radius: 8px; margin: 0 0 12px; overflow-x: auto; font-family: var(--mono); font-size: 14px; white-space: pre-wrap; }
+.editor-area img { max-width: 100%; border-radius: 8px; }
+.editor-area hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
+.editor-area a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }

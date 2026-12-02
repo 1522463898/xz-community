@@ -25,3 +25,10 @@
 - 许可说明：https://github.com/tailwindlabs/tailwindcss/blob/master/LICENSE
 
 如果继续分发本项目，请保留上述资源及其许可声明。
+
+## Quicksand
+
+- 位置：`assets/vendor/fonts/Quicksand-*.woff2`
+- 许可证：SIL Open Font License 1.1
+- 项目地址：https://github.com/andrew-paglinawan/QuicksandFamily
+- 许可说明：https://scripts.sil.org/OFL
